@@ -1,5 +1,5 @@
 [README (2).md](https://github.com/user-attachments/files/31511078/README.2.md)
-# Ryan Voice Trainer
+# Pocket Ryan - Voice Trainer
 
 A real-time voice training tool built on the ESP32-S3, designed for vocal feminization practice. Runs on a 2.8" touchscreen with live pitch detection, formant tracking, spectrogram visualization, and coaching feedback — no phone or computer required during practice.
 
