@@ -27,6 +27,9 @@ All processing happens on-device in real time. No cloud, no app, no latency.
 | **Panlee ZX2D80CE02S-2432** | ESP32-S3 board with 2.8" IPS touchscreen (240×320, ILI9341, FT6336G touch) |
 | **INMP441** | I2S MEMS microphone breakout |
 | **AMS1117-3.3** | 3.3V voltage regulator (the board header only has 5V) |
+https://www.amazon.com/dp/B089MZM12H?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+https://www.amazon.com/dp/B0F944JC5N?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+https://www.amazon.com/dp/B0GGBCMWCQ?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
 ### Optional
 
